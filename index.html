@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LEE YUNJU — Model</title>
+  <meta name="description" content="모델 이윤주의 포트폴리오입니다.">
+  <meta property="og:title" content="LEE YUNJU — Model">
+  <meta property="og:description" content="Model based in Seoul">
+  <meta property="og:image" content="images/og.jpg">
+
+  <!-- 폰트: Actor = Pretendard + Inter Tight / Lovely = Jost / Street = Archivo Expanded -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,400;125,600&family=Inter+Tight:wght@400;500&family=Jost:wght@400;500&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-mood="actor">
+
+  <!-- ================= HEADER ================= -->
+  <header class="header">
+    <a href="#top" class="header__logo">LEE YUNJU</a>
+    <nav class="header__nav" aria-label="주요 메뉴">
+      <a href="#profile">Profile</a>
+      <a href="#works">Works</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- =========================================================
+         HERO 1. ACTOR — 배우 프로필 (레퍼런스 1·2)
+         ========================================================= -->
+    <section class="hero hero--actor" aria-label="Actor 무드 첫 화면">
+      <div class="ac-split">
+        <div class="ac-info">
+          <div>
+            <p class="ac-en">LEE YUNJU</p>
+            <h1 class="ac-name">이윤주</h1>
+            <p class="ac-sub">Model · Seoul</p>
+          </div>
+          <dl class="ac-list">
+            <div><dt>Body</dt><dd>[000] · [00]-[00]-[00] · [000]</dd></div>
+            <div><dt>Editorial</dt><dd>[매거진명] (2026)</dd></div>
+            <div><dt>Commercial</dt><dd>[브랜드명] (2026)</dd></div>
+            <div><dt>Show</dt><dd>[쇼 / 행사명] (2025)</dd></div>
+          </dl>
+        </div>
+        <figure class="ac-photo">
+          <!-- <img src="images/actor_main.jpg" alt="이윤주 프로필 사진"> -->
+          <div class="ph"><span>Main photo</span></div>
+        </figure>
+      </div>
+
+      <!-- 큰 전신 사진 위로 클로즈업 4장 (레퍼런스 2) -->
+      <div class="strip">
+        <figure class="strip__bg"><div class="ph"><span>Full body</span></div></figure>
+        <ul class="strip__row">
+          <li><div class="ph"><span>Close-up</span></div></li>
+          <li><div class="ph"><span>Close-up</span></div></li>
+          <li><div class="ph"><span>Close-up</span></div></li>
+          <li><div class="ph"><span>Close-up</span></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         HERO 2. LOVELY — 한 장을 조각낸 사진 + 흩어진 작은 사진 (레퍼런스 4)
+         ========================================================= -->
+    <section class="hero hero--lovely" aria-label="Lovely 무드 첫 화면">
+      <h1 class="lv-title" aria-label="A page of Yunju">
+        <span class="lv-title__top">a page<i class="lv-dot" aria-hidden="true"></i></span>
+        <span class="lv-title__of">of</span>
+        <span class="lv-title__name" aria-hidden="true"><span>Y</span><span>u</span><span>n</span><span>j</span><span>u</span></span>
+      </h1>
+
+      <!-- 가운데 사진 1장을 12조각으로. 실제 사진은 style.css의 --lv-photo 에 넣기 -->
+      <div class="lv-tiles" aria-hidden="true">
+        <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+      </div>
+
+      <!-- 흩어진 작은 사진: 끌어서 옮길 수 있음 -->
+      <div class="lv-pics">
+        <figure class="lv-pic" style="--x:12%; --y:30%; --r:-4deg"><div class="ph"></div></figure>
+        <figure class="lv-pic" style="--x:80%; --y:16%; --r:3deg"><div class="ph"></div></figure>
+        <figure class="lv-pic lv-pic--sm" style="--x:8%;  --y:68%; --r:2deg"><div class="ph"></div></figure>
+        <figure class="lv-pic" style="--x:84%; --y:50%; --r:-2deg"><div class="ph"></div></figure>
+        <figure class="lv-pic lv-pic--sm" style="--x:66%; --y:8%;  --r:-3deg"><div class="ph"></div></figure>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         HERO 3. STREET — 블랙, 풀스크린, 절제된 레드
+         ========================================================= -->
+    <section class="hero hero--street" aria-label="Street 무드 첫 화면">
+      <figure class="st-photo"><div class="ph"><span>Main photo · full bleed</span></div></figure>
+      <div class="st-text">
+        <h1 class="st-title">Lee<br>Yunju<i class="st-dot" aria-hidden="true"></i></h1>
+        <p class="st-sub">Model — Seoul</p>
+      </div>
+    </section>
+
+    <!-- ================= PROFILE ================= -->
+    <section class="section profile" id="profile">
+      <h2 class="sec-title">Profile</h2>
+      <div class="profile__grid">
+        <dl class="stats">
+          <div><dt>Height</dt><dd>[000]</dd></div>
+          <div><dt>Bust</dt><dd>[00]</dd></div>
+          <div><dt>Waist</dt><dd>[00]</dd></div>
+          <div><dt>Hips</dt><dd>[00]</dd></div>
+          <div><dt>Shoes</dt><dd>[000]</dd></div>
+          <div><dt>Hair</dt><dd>[Black]</dd></div>
+          <div><dt>Eyes</dt><dd>[Brown]</dd></div>
+          <div><dt>Born</dt><dd>[0000]</dd></div>
+        </dl>
+        <div class="profile__bio">
+          <p class="profile__lead">[이윤주를 소개하는 한두 문장. 예: 카메라 앞에서 다양한 얼굴을 보여주는 모델 이윤주입니다.]</p>
+          <p class="profile__sub">[주요 분야: 패션 화보, 광고, 뷰티 등]</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= WORKS ================= -->
+    <section class="section works" id="works">
+      <div class="works__head">
+        <h2 class="sec-title">Works</h2>
+        <div class="tabs" role="group" aria-label="갤러리 분류">
+          <button type="button" class="is-active" data-cat="all">All</button>
+          <button type="button" data-cat="editorial">Editorial</button>
+          <button type="button" data-cat="commercial">Commercial</button>
+          <button type="button" data-cat="digitals">Digitals</button>
+        </div>
+      </div>
+
+      <!-- 사진 1장 = li 1개. <div class="ph">…</div> 를 <img src="images/w01.jpg" alt="설명"> 으로 교체 -->
+      <ul class="gallery">
+        <li class="g" data-cat="editorial"><button type="button" class="g__btn"><div class="ph"><span>Editorial 01</span></div></button><p class="g__cap">[매거진명] · 2026</p></li>
+        <li class="g" data-cat="commercial"><button type="button" class="g__btn"><div class="ph"><span>Commercial 01</span></div></button><p class="g__cap">[브랜드명] · 2026</p></li>
+        <li class="g" data-cat="digitals"><button type="button" class="g__btn"><div class="ph"><span>Digital · Front</span></div></button><p class="g__cap">Digitals · No makeup</p></li>
+        <li class="g" data-cat="editorial"><button type="button" class="g__btn"><div class="ph"><span>Editorial 02</span></div></button><p class="g__cap">[매거진명] · 2025</p></li>
+        <li class="g" data-cat="commercial"><button type="button" class="g__btn"><div class="ph"><span>Commercial 02</span></div></button><p class="g__cap">[브랜드명] · 2025</p></li>
+        <li class="g" data-cat="digitals"><button type="button" class="g__btn"><div class="ph"><span>Digital · Side</span></div></button><p class="g__cap">Digitals · Profile</p></li>
+        <li class="g" data-cat="editorial"><button type="button" class="g__btn"><div class="ph"><span>Editorial 03</span></div></button><p class="g__cap">[매거진명] · 2025</p></li>
+        <li class="g" data-cat="commercial"><button type="button" class="g__btn"><div class="ph"><span>Commercial 03</span></div></button><p class="g__cap">[브랜드명] · 2025</p></li>
+      </ul>
+    </section>
+
+    <!-- ================= EXPERIENCE ================= -->
+    <section class="section exp" id="experience">
+      <h2 class="sec-title">Experience</h2>
+      <ul class="exp__list">
+        <li><span class="exp__year">2026</span><span class="exp__name">[클라이언트 / 매거진]</span><span class="exp__type">Editorial</span></li>
+        <li><span class="exp__year">2026</span><span class="exp__name">[브랜드명] 캠페인</span><span class="exp__type">Commercial</span></li>
+        <li><span class="exp__year">2025</span><span class="exp__name">[쇼 / 행사명]</span><span class="exp__type">Show</span></li>
+        <li><span class="exp__year">2025</span><span class="exp__name">[브랜드명] 룩북</span><span class="exp__type">Lookbook</span></li>
+        <li><span class="exp__year">2025</span><span class="exp__name">[뷰티 브랜드명]</span><span class="exp__type">Beauty</span></li>
+      </ul>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="section contact" id="contact">
+      <h2 class="contact__title"><span>Book</span><span>Yunju</span></h2>
+      <ul class="contact__links">
+        <li><a href="https://instagram.com/[아이디]" target="_blank" rel="noopener"><span>Instagram</span><span>@[아이디] ↗</span></a></li>
+        <li><a href="mailto:[이메일]"><span>Email</span><span>[이메일] ↗</span></a></li>
+        <li><a href="images/compcard.pdf" download><span>Comp card</span><span>PDF ↓</span></a></li>
+        <li><button type="button" id="save-contact"><span>Save contact</span><span>연락처 저장 ↓</span></button></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© 2026 Lee Yunju</span>
+    <span>Design &amp; Code — <a href="https://mimzu.github.io" target="_blank" rel="noopener">Chang Minju</a></span>
+  </footer>
+
+  <!-- ================= 무드 전환 ================= -->
+  <div class="mood" role="group" aria-label="무드 전환">
+    <button type="button" data-mood="actor" aria-pressed="true">Actor</button>
+    <button type="button" data-mood="lovely" aria-pressed="false">Lovely</button>
+    <button type="button" data-mood="street" aria-pressed="false">Street</button>
+  </div>
+
+  <!-- 무드 바뀔 때 화면을 덮는 막 -->
+  <div class="wipe" aria-hidden="true"><span class="wipe__label"></span></div>
+
+  <!-- ================= 크게 보기 ================= -->
+  <dialog class="lightbox" id="lightbox" aria-label="사진 크게 보기">
+    <button type="button" class="lightbox__close" data-close>Close</button>
+    <div class="lightbox__stage" id="lb-stage"></div>
+    <p class="lightbox__cap" id="lb-cap"></p>
+    <div class="lightbox__nav">
+      <button type="button" data-move="-1">← Prev</button>
+      <button type="button" data-move="1">Next →</button>
+    </div>
+  </dialog>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
