@@ -45,6 +45,8 @@ body {
 }
 
 /* ---------- 사진 3칸 ---------- */
+.photos { display: contents; }          /* PC에선 감싸는 상자가 없는 것처럼 */
+.photos__count, .actions { display: none; }
 .photo { position: absolute; overflow: hidden; }
 .photo--1 { left: 0;                   top: 0;                   width: calc(var(--u) * 418); height: calc(var(--u) * 616); background: var(--ph-1); }
 .photo--2 { left: calc(var(--u) * 418); top: 0;                   width: calc(var(--u) * 418); height: calc(var(--u) * 616); background: var(--ph-2); }
@@ -82,30 +84,55 @@ body {
 .qr .ph { font-size: calc(var(--u) * 12); }
 
 /* =========================================================
-   휴대폰: 세로로 쌓기
+   휴대폰: 명함처럼 보는 화면
    ========================================================= */
 @media (max-width: 720px) {
-  body { padding: 0; place-items: start stretch; }
-  .stage { width: 100%; }
+  body { display: block; padding: 0; background: var(--bg); }
   .card {
-    --u: 1px;                            /* 휴대폰에선 원본 크기 그대로 */
-    aspect-ratio: auto; box-shadow: none;
-    display: grid; grid-template-columns: 1fr 1fr; gap: 0 0; padding-bottom: 32px;
+    --u: 1px; aspect-ratio: auto; box-shadow: none; overflow: visible;
+    display: flex; flex-direction: column; padding-bottom: 110px;   /* 아래 고정 버튼 자리 */
   }
-  .photo, .info, .en-name, .col, .qr { position: static; }
+  .info, .en-name, .col, .qr, .photo { position: static; }
 
-  .info { grid-column: 1 / -1; grid-row: 1; flex-wrap: wrap; gap: 4px 16px; padding: 24px 20px 16px; }
+  /* 이름 영역 */
+  .en-name { order: 1; padding: 36px 24px 6px; font-size: 12px; letter-spacing: .24em; color: var(--muted); }
+  .info { order: 2; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; padding: 0 24px 24px; }
+  .info__name { width: 100%; font-size: 34px; }
   .info__birth, .info__tel { margin-left: 0; font-size: 15px; }
-  .en-name { grid-column: 1 / -1; grid-row: 2; padding: 0 20px 20px; font-size: 18px; }
+  .info__icon { width: 16px; height: 16px; align-self: center; }
 
-  .photo--1, .photo--2 { width: 100%; height: auto; aspect-ratio: 3 / 4.4; }
-  .photo--1 { grid-row: 3; }
-  .photo--2 { grid-row: 3; }
-  .photo--3 { grid-column: 1 / -1; grid-row: 4; width: 62%; height: auto; aspect-ratio: 297 / 451; margin: 20px auto 0; }
+  /* 사진: 옆으로 넘기는 슬라이드 */
+  .photos {
+    order: 3; display: flex; overflow-x: auto; scroll-snap-type: x mandatory;
+    scrollbar-width: none; -webkit-overflow-scrolling: touch;
+  }
+  .photos::-webkit-scrollbar { display: none; }
+  .photo { flex: 0 0 100%; width: 100%; height: auto; aspect-ratio: 3 / 4; scroll-snap-align: start; }
+  .photo--3 { margin: 0; }
+  .photos__count {
+    order: 4; display: block; align-self: flex-end; padding: 10px 24px 0;
+    font-size: 12px; letter-spacing: .1em; color: var(--muted);
+  }
 
-  .col { grid-column: 1 / -1; padding: 28px 20px 0; }
-  .col__list li { line-height: 1.9; font-size: 15px; white-space: normal; }
-  .qr { grid-column: 1 / -1; width: 96px; height: 96px; margin: 32px 20px 0; }
+  /* 경력 */
+  .col { order: 5; margin: 0 24px; padding: 22px 0; border-top: 1px solid #E4E2DB; }
+  .col--1 { margin-top: 20px; border-top-color: var(--ink); }
+  .col__title { font-size: 14px; margin-bottom: 8px; }
+  .col__list li { font-size: 15px; line-height: 1.9; white-space: normal; }
+
+  .qr { display: none; }   /* 폰으로 보고 있으니 QR은 필요 없음 */
+
+  /* 아래 고정 연락 버튼 */
+  .actions {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 10;
+    display: flex; gap: 8px; padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
+    background: rgba(252, 251, 244, .94); backdrop-filter: blur(8px); border-top: 1px solid #E4E2DB;
+  }
+  .actions__btn {
+    flex: 1; height: 52px; display: grid; place-items: center; border-radius: 999px;
+    border: 1px solid var(--ink); font-size: 15px; font-weight: 600; color: var(--ink);
+  }
+  .actions__btn--main { flex: 1.6; background: var(--ink); color: var(--bg); }
 }
 
 /* =========================================================
@@ -116,5 +143,6 @@ body {
   html, body { width: 210mm; height: 148mm; overflow: hidden; }
   body { display: block; padding: 0; background: none; }
   .stage { width: 210mm; }
+  .actions, .photos__count { display: none !important; }
   .card { height: 148mm; aspect-ratio: auto; box-shadow: none; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 }
