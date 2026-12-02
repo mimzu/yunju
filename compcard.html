@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>이윤주 LEE YUNJU — Comp Card</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+  <link rel="stylesheet" href="./css/comcard.css">
+</head>
+<body>
+
+  <main class="stage">
+    <article class="card" aria-label="이윤주 컴카드">
+
+      <!-- ===== 사진 3칸 =====
+           사진 넣는 법: <div class="ph">…</div> 를
+           <img src="images/comp_01.jpg" alt="이윤주 프로필 사진 1"> 로 바꾸기 -->
+      <figure class="photo photo--1"><div class="ph">PHOTO 01</div></figure>
+      <figure class="photo photo--2"><div class="ph">PHOTO 02</div></figure>
+      <figure class="photo photo--3"><div class="ph">PHOTO 03</div></figure>
+
+      <!-- ===== 상단 정보 ===== -->
+      <header class="info">
+        <h1 class="info__name">이윤주</h1>
+        <p class="info__birth"><time datetime="2001-07-14">2001.07.14</time></p>
+        <p class="info__tel">
+          <svg class="info__icon" viewBox="0 0 20 20" aria-hidden="true">
+            <circle cx="10" cy="10" r="10" fill="currentColor"/>
+            <circle cx="10" cy="7.2" r="3.3" fill="#FCFBF4"/>
+            <path d="M3.6 16.2a7.2 5 0 0 1 12.8 0A9.8 9.8 0 0 1 10 19.4a9.8 9.8 0 0 1-6.4-3.2z" fill="#FCFBF4"/>
+          </svg>
+          <a href="tel:01074767199">010-7476-7199</a>
+        </p>
+      </header>
+      <p class="en-name" lang="en">LEEYUNJU</p>
+
+      <!-- ===== 하단 경력 ===== -->
+      <section class="col col--1">
+        <h2 class="col__title">브랜드 모델</h2>
+        <ul class="col__list">
+          <li>[브랜드명] 전속모델 (2025-2026)</li>
+          <li>[브랜드명] 전속모델 (2025-2026)</li>
+          <li>[브랜드명] 전속모델 (2025-2026)</li>
+          <li>[브랜드명] 전속모델 (2025-2026)</li>
+        </ul>
+      </section>
+
+      <section class="col col--2">
+        <h2 class="col__title">협업</h2>
+        <ul class="col__list">
+          <li>[브랜드명] 룩북 (2026)</li>
+          <li>[브랜드명] SNS 콘텐츠 (2026)</li>
+          <li>[브랜드명] 상세페이지 (2026)</li>
+        </ul>
+      </section>
+
+      <section class="col col--3">
+        <h2 class="col__title">프로필</h2>
+        <ul class="col__list">
+          <li>키 163cm</li>
+          <li>[00] - [00] - [00]</li>
+          <li>신발 225mm</li>
+        </ul>
+      </section>
+
+      <!-- ===== QR: <div class="ph">QR</div> 를 <img src="images/qr.png" alt="이윤주 포트폴리오 QR 코드"> 로 교체 ===== -->
+      <div class="qr"><div class="ph">QR</div></div>
+
+    </article>
+  </main>
+
+</body>
+</html>
